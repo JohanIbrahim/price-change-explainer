@@ -18,9 +18,7 @@ If your company is **ready to adopt a new supplier price submission system**, go
 
 ## Demo video
 
-**PENDING (upload):** the video is recorded (2:40, with subtitles, real program and real AI answer). Upload it to
-GitHub as `GITHUB_GUIDE.md` step 6 says and paste the `https://github.com/user-attachments/...` link on its own line
-here, replacing this paragraph. The script is in `docs/demo_script.md`.
+https://github.com/user-attachments/assets/84946492-5b1e-4525-82cb-98f7348a217a
 
 ![Architecture and data flow](docs/architecture.png)
 

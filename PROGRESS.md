@@ -66,7 +66,7 @@ Legacy system started 2026-12-08 (docker compose up); 6 SAP exports, 12 old BOMs
 ## Pending (needs Johan)
 - [x] GitHub user name JohanIbrahim filled in (READMEs, DEVELOPING, `johan_ibrahim_capstone1.txt`)
 - [ ] Commit and push yourself; push tag `v1.0.0`; check the Release has the Setup .exe and Actions is green
-- [ ] Upload `scenario1_demo.webm` (GITHUB_GUIDE.md step 6) and paste the link under "Demo video" in the README
+- [x] Uploaded `scenario1_demo.webm` (GITHUB_GUIDE.md step 6) and pasted the link under "Demo video" in the README
 - [ ] Clean-PC install test (this PC is Windows 11 Home: no Windows Sandbox) (`docs/installer_test.md`)
 - [ ] Optional: a stopwatch rehearsal to replace the "read and reply" estimate in Time saved
 - [ ] Read the improvement plan and make it your own; be ready to explain it and the code in the live demo
