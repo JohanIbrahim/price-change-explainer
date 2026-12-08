@@ -201,20 +201,31 @@ estimate too. A stopwatch rehearsal by a real buyer would make both firmer.
 
 ## Improvement plan
 
-What I would do next, in this order. Effort is my estimate for one developer.
+**The main weakness is not the code, it is the remarks.** The tool can only explain a price change that a supplier
+wrote a reason for. About a third of the 2026 remarks are blank or vague ("adjustment", "-"), so for those items the
+best the tool can say is "unexplained". A better AI model would not fix this, because the information is not in the
+files. So the first thing I would change is the way reasons are captured, not the program.
+
+**What I would do, in this order** (effort is my estimate for one developer):
 
 | # | Change | Why | Effort | Cost | Who has to change |
 | --- | --- | --- | --- | --- | --- |
-| 1 | **A one-line rule for supplier remarks**: "say what changed: material, labour, duty, freight or exchange rate, and by how much" | A third of the 2026 remarks are blank or vague ("adjustment", "-"). Better remarks help more than any AI | 1 day (wording, one e-mail to suppliers) | none | the item managers ask for it; suppliers write it |
-| 2 | **Export the answer** to Excel or PDF, with the sources | Procurement pastes the answer into a reply today | 2–3 days | none | nobody |
-| 3 | **Remember past answers** per product and date, so the same question costs nothing the second time | Saves AI cost and the 20–25 s wait | 2 days | saves about US$0.0017 a repeat | nobody |
-| 4 | **Read the SAP export folder on a schedule** instead of when someone opens the page | The files are fresh when the buyer asks | 3 days, plus IT time for the export job | none | IT sets up the scheduled SAP export |
-| 5 | **Move to Scenario 2** once suppliers are ready to submit prices on a page | Reasons are then required and approved, and SAP gets an export file | see the Scenario 2 repository | hosting about US$10–20 a month | suppliers, item managers, IT |
+| 1 | **A simple rule for supplier remarks:** every price change must say what changed (material, labour, duty, freight or exchange rate) and by how much | It fixes the biggest weakness at the source, costs nothing, and the tool picks up the better remarks with no change to the code | 1 day (write the rule, one e-mail to suppliers) | none | item managers ask for it; suppliers write it |
+| 2 | **Export the answer** to Excel or PDF, with its sources | Today the buyer copies the answer into a reply by hand | 2–3 days | none | nobody |
+| 3 | **Remember past answers** per product and date | The same question then costs no AI money and no 20–25 s wait | 2 days | saves about US$0.0017 per repeat | nobody |
+| 4 | **Read the SAP export on a schedule** (for example every night) instead of only when someone opens the page | The files are always up to date when a buyer asks | 3 days, plus IT time for the export job | none | IT sets up the scheduled SAP export |
+| 5 | **Move to Scenario 2** when suppliers are ready to submit prices on a web page | There a reason is required before a price can be approved, so the remark problem is solved by design | see the Scenario 2 repository | hosting about US$10–20 a month | suppliers, item managers, IT |
+
+**Why this order:** step 1 is the cheapest and helps the most, and it needs no programming. Steps 2–4 make the tool
+nicer to use but do not change the quality of the answer. Step 5 is the real long-term fix, but it asks suppliers to
+change how they work, so it should come after the simple rule has shown whether suppliers are willing to write better
+reasons.
 
 **Risks:**
-- Suppliers may ignore the remark rule. The tool keeps working: it shows blank and vague remarks as "unexplained".
-- A new Excel layout from a supplier stops the importer for that file. It is flagged on the page, and the fix is a
-  few lines in `src/importer.py`.
+- Suppliers may ignore the remark rule. The tool still works: blank and vague remarks are shown as "unexplained", so the
+  item managers can see which suppliers to remind.
+- A supplier sends a new Excel layout. The importer flags that file on the page, and the fix is a few lines in
+  `src/importer.py`.
 - The AI model or its price changes. The model is a setting, the evaluation (`eval/run_eval.py`) shows whether a new
   model is as good, and the answer without AI always works.
 
