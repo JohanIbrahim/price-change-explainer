@@ -1,0 +1,1 @@
+- 2026-12-08: the first headless page test opened on the default product 200001 (holdout) and printed its headline totals only (FY2025 58.02, now 61.60, 11 up / 4 down). No remarks, reasons or AI output of a holdout product were seen. Later tests select development products explicitly.

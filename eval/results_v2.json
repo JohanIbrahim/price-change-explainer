@@ -1,0 +1,726 @@
+{
+ "gpt-6-luna": {
+  "calls": [
+   {
+    "product": "200001 RICE COOKER 1.8L",
+    "status": "ok",
+    "ms": 4968,
+    "tokens_in": 2028,
+    "tokens_out": 571,
+    "note": "model refused temperature 0; used its default evaluation run"
+   },
+   {
+    "product": "200003 ELECTRIC KETTLE 1.7L",
+    "status": "ok",
+    "ms": 19347,
+    "tokens_in": 2449,
+    "tokens_out": 3451,
+    "note": "model refused temperature 0; used its default evaluation run"
+   },
+   {
+    "product": "200009 TOASTER 2-SLICE",
+    "status": "ok",
+    "ms": 20079,
+    "tokens_in": 2664,
+    "tokens_out": 3339,
+    "note": "model refused temperature 0; used its default evaluation run"
+   }
+  ],
+  "questions": [
+   {
+    "id": "Q1",
+    "verdict": "missed",
+    "themes_found": [],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q2",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q3",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q4",
+    "verdict": "missed",
+    "themes_found": [],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q5",
+    "verdict": "missed",
+    "themes_found": [],
+    "themes_expected": [
+     "promotion or discount",
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q6",
+    "verdict": "missed",
+    "themes_found": [],
+    "themes_expected": [
+     "exchange rate",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q7",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q8",
+    "verdict": "found",
+    "themes_found": [
+     "freight",
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "freight",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Suppliers cite increased ocean freight and higher plastic raw-material costs, alongside the unclear remark “Prmoo price.”",
+    "cited": [
+     "E66",
+     "E67",
+     "E70"
+    ]
+   },
+   {
+    "id": "Q9",
+    "verdict": "found",
+    "themes_found": [
+     "promotion or discount"
+    ],
+    "themes_expected": [
+     "promotion or discount"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Suppliers cite a volume discount and promotional pricing.",
+    "cited": [
+     "E35",
+     "E36",
+     "E37"
+    ]
+   },
+   {
+    "id": "Q10",
+    "verdict": "found",
+    "themes_found": [
+     "exchange rate"
+    ],
+    "themes_expected": [
+     "exchange rate"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The supplier cites an exchange-rate adjustment.",
+    "cited": [
+     "E18"
+    ]
+   },
+   {
+    "id": "Q11",
+    "verdict": "found",
+    "themes_found": [
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Suppliers cite inflation, higher PP resin and petrochemical costs, as well as a volume discount and promotional pricing.",
+    "cited": [
+     "E36",
+     "E39",
+     "E40",
+     "E41",
+     "E42",
+     "E43",
+     "E44"
+    ]
+   },
+   {
+    "id": "Q12",
+    "verdict": "found",
+    "themes_found": [
+     "material cost down"
+    ],
+    "themes_expected": [
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Suppliers cite lower raw-material or material costs.",
+    "cited": [
+     "E19",
+     "E20",
+     "E21"
+    ]
+   }
+  ],
+  "items_explained": 32,
+  "items_changed": 51,
+  "made_up": {
+   "200003/100018": [
+    "quote 'labour cost; tariff - US trade tension; DUTY UP, SHARED 50/50; stainless steel nickel price higher; Metal raw material cost increase; Aluminium price increase' is not the supplier's exact words"
+   ],
+   "200003/100017": [
+    "quote 'Metal raw material cost increase; Duty up, shared 50/50; steel price up; stainless steel nickel price higher' is not the supplier's exact words"
+   ],
+   "200003/100010": [
+    "quote 'alu ingot cost up; labuor cost; labour cost ?; Aluminium price increase; Metal raw material cost increase' is not the supplier's exact words"
+   ],
+   "200003/100021": [
+    "quote 'Material cost reduced; Promo price; Promo price ?' is not the supplier's exact words"
+   ],
+   "200003/100001": [
+    "quote 'Volume discount; Promo price; Promop rice' is not the supplier's exact words"
+   ],
+   "200003/100003": [
+    "quote 'inflation adjustment; petrochemical price surge' is not the supplier's exact words"
+   ],
+   "200003/100015": [
+    "quote 'Aluminium price increase; ocean freight increase, passed to buyer; steel priec up; Aluminium price increase ?' is not the supplier's exact words"
+   ],
+   "200003/100029": [
+    "quote 'labour cost; Duty up, shared 50/50 ?' is not the supplier's exact words"
+   ],
+   "200003/100022": [
+    "quote 'gaji min naik, labour cost up; Cost up across the board; tariff ipmact' is not the supplier's exact words"
+   ],
+   "200003/100045": [
+    "quote 'Raw material price down; Volume discount' is not the supplier's exact words"
+   ],
+   "200003/100040": [
+    "quote 'Prmoo price; ocean freight increase, passed to buyer; Plastic raw material up' is not the supplier's exact words"
+   ],
+   "200009/100010": [
+    "quote '\"alu ingot cost up\"; \"labuor cost\"; \"labour cost ?\"; \"Aluminium price increase\"; \"Metal raw material cost increase\"' is not the supplier's exact words"
+   ],
+   "200009/100030": [
+    "quote '\"raw material price down\"; \"Material cost reduced\"' is not the supplier's exact words"
+   ],
+   "200009/100021": [
+    "quote '\"Material cost reduced\"; \"Promo price\"; \"Promo price ?\"' is not the supplier's exact words"
+   ],
+   "200009/100035": [
+    "quote '\"gaji min naik, labour cost up\"; \"DUTY UP, SHARED 50/50\"' is not the supplier's exact words"
+   ],
+   "200009/100003": [
+    "quote '\"inflation adjustment\"; \"petrochemical price surge\"' is not the supplier's exact words"
+   ],
+   "200009/100036": [
+    "quote '\"inflation adjustment\"; \"Volume discount\"; \"Promo price\"; \"PP resni cost increase\"; \"petrochemical price surge\"; \"PP resin cost increase\"' is not the supplier's exact words"
+   ],
+   "200009/100015": [
+    "quote '\"Aluminium price increase\"; \"ocean freight increase, passed to buyer\"; \"steel priec up\"; \"Aluminium price increase ?\"' is not the supplier's exact words"
+   ],
+   "200009/100007": [
+    "quote '\"Material cost reduced\"; \"Better price for next year commitment\"' is not the supplier's exact words"
+   ],
+   "200009/100032": [
+    "quote '\"Promo price\"; \"Labour cost increase - min wage\"; \"Volume discount\"; \"Duty up, shared 50/50\"; \"tariff imapct\"' is not the supplier's exact words"
+   ],
+   "200009/100044": [
+    "quote '\"gaji min naik, labour cost up\"; \"Currency fluctuation\"; \"import duty increase from Apr\"' is not the supplier's exact words"
+   ],
+   "200009/100047": [
+    "quote '\"Better price for next year commitment ?\"; \"Better price for next year commitment\"; \"labour cost\"; \"Electricity tariff up at factory ?\"; \"import duty increase from Apr\"' is not the supplier's exact words"
+   ]
+  },
+  "validation_problems": {
+   "200001": [],
+   "200003": [
+    "100018: quote 'labour cost; tariff - US trade tension; DUTY UP, SHARED 50/50; stainless steel nickel price higher; Metal raw material cost increase; Aluminium price increase' is not the supplier's exact words: replaced with the remark.",
+    "100017: quote 'Metal raw material cost increase; Duty up, shared 50/50; steel price up; stainless steel nickel price higher' is not the supplier's exact words: replaced with the remark.",
+    "100010: quote 'alu ingot cost up; labuor cost; labour cost ?; Aluminium price increase; Metal raw material cost increase' is not the supplier's exact words: replaced with the remark.",
+    "100021: quote 'Material cost reduced; Promo price; Promo price ?' is not the supplier's exact words: replaced with the remark.",
+    "100001: quote 'Volume discount; Promo price; Promop rice' is not the supplier's exact words: replaced with the remark.",
+    "100003: quote 'inflation adjustment; petrochemical price surge' is not the supplier's exact words: replaced with the remark.",
+    "100015: quote 'Aluminium price increase; ocean freight increase, passed to buyer; steel priec up; Aluminium price increase ?' is not the supplier's exact words: replaced with the remark.",
+    "100029: quote 'labour cost; Duty up, shared 50/50 ?' is not the supplier's exact words: replaced with the remark.",
+    "100022: quote 'gaji min naik, labour cost up; Cost up across the board; tariff ipmact' is not the supplier's exact words: replaced with the remark.",
+    "100045: quote 'Raw material price down; Volume discount' is not the supplier's exact words: replaced with the remark.",
+    "100040: quote 'Prmoo price; ocean freight increase, passed to buyer; Plastic raw material up' is not the supplier's exact words: replaced with the remark."
+   ],
+   "200009": [
+    "100010: quote '\"alu ingot cost up\"; \"labuor cost\"; \"labour cost ?\"; \"Aluminium price increase\"; \"Metal raw material cost increase\"' is not the supplier's exact words: replaced with the remark.",
+    "100030: quote '\"raw material price down\"; \"Material cost reduced\"' is not the supplier's exact words: replaced with the remark.",
+    "100021: quote '\"Material cost reduced\"; \"Promo price\"; \"Promo price ?\"' is not the supplier's exact words: replaced with the remark.",
+    "100035: quote '\"gaji min naik, labour cost up\"; \"DUTY UP, SHARED 50/50\"' is not the supplier's exact words: replaced with the remark.",
+    "100003: quote '\"inflation adjustment\"; \"petrochemical price surge\"' is not the supplier's exact words: replaced with the remark.",
+    "100036: quote '\"inflation adjustment\"; \"Volume discount\"; \"Promo price\"; \"PP resni cost increase\"; \"petrochemical price surge\"; \"PP resin cost increase\"' is not the supplier's exact words: replaced with the remark.",
+    "100015: quote '\"Aluminium price increase\"; \"ocean freight increase, passed to buyer\"; \"steel priec up\"; \"Aluminium price increase ?\"' is not the supplier's exact words: replaced with the remark.",
+    "100007: quote '\"Material cost reduced\"; \"Better price for next year commitment\"' is not the supplier's exact words: replaced with the remark.",
+    "100032: quote '\"Promo price\"; \"Labour cost increase - min wage\"; \"Volume discount\"; \"Duty up, shared 50/50\"; \"tariff imapct\"' is not the supplier's exact words: replaced with the remark.",
+    "100044: quote '\"gaji min naik, labour cost up\"; \"Currency fluctuation\"; \"import duty increase from Apr\"' is not the supplier's exact words: replaced with the remark.",
+    "100047: quote '\"Better price for next year commitment ?\"; \"Better price for next year commitment\"; \"labour cost\"; \"Electricity tariff up at factory ?\"; \"import duty increase from Apr\"' is not the supplier's exact words: replaced with the remark."
+   ]
+  },
+  "doubts": {
+   "200001": [],
+   "200003": [
+    {
+     "evidence_id": "E27",
+     "note": "The remark cites stainless-steel nickel for an aluminium heat plate."
+    },
+    {
+     "evidence_id": "E41",
+     "note": "The remark cites aluminium for a brass terminal."
+    },
+    {
+     "evidence_id": "E45",
+     "note": "The remark cites aluminium for a brass terminal."
+    },
+    {
+     "evidence_id": "E46",
+     "note": "The remark cites steel for a brass terminal."
+    },
+    {
+     "evidence_id": "E47",
+     "note": "The remark cites aluminium for a brass terminal and is marked uncertain."
+    },
+    {
+     "evidence_id": "E66",
+     "note": "The wording is unclear, and “Prmoo price” may not fit an item whose cost rose."
+    }
+   ],
+   "200009": [
+    {
+     "evidence_id": "E11",
+     "note": "The remark names stainless steel and nickel for an item named an aluminium heat plate; the material description may not fit."
+    },
+    {
+     "evidence_id": "E45",
+     "note": "The remark names aluminium for an item named a brass terminal; the material description may not fit."
+    },
+    {
+     "evidence_id": "E49",
+     "note": "The remark names aluminium for an item named a brass terminal; the material description may not fit."
+    },
+    {
+     "evidence_id": "E50",
+     "note": "The remark names steel for an item named a brass terminal; the material description may not fit."
+    },
+    {
+     "evidence_id": "E51",
+     "note": "The reportedly uncertain remark names aluminium for an item named a brass terminal; the material description may not fit."
+    }
+   ]
+  }
+ },
+ "gpt-4.1-mini": {
+  "calls": [
+   {
+    "product": "200001 RICE COOKER 1.8L",
+    "status": "ok",
+    "ms": 12919,
+    "tokens_in": 2029,
+    "tokens_out": 1046,
+    "note": "evaluation run"
+   },
+   {
+    "product": "200003 ELECTRIC KETTLE 1.7L",
+    "status": "ok",
+    "ms": 15332,
+    "tokens_in": 2450,
+    "tokens_out": 1209,
+    "note": "evaluation run"
+   },
+   {
+    "product": "200009 TOASTER 2-SLICE",
+    "status": "ok",
+    "ms": 21454,
+    "tokens_in": 2665,
+    "tokens_out": 1623,
+    "note": "evaluation run"
+   }
+  ],
+  "questions": [
+   {
+    "id": "Q1",
+    "verdict": "found",
+    "themes_found": [
+     "duty or tariff",
+     "labour",
+     "metal"
+    ],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Cost increased due to labour cost, metal raw material cost increase, and tariffs.",
+    "cited": [
+     "E1",
+     "E3",
+     "E5",
+     "E6",
+     "E7",
+     "E8",
+     "E9",
+     "E10"
+    ]
+   },
+   {
+    "id": "Q2",
+    "verdict": "made up a reason",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "No remarks provided to explain cost decrease.",
+    "cited": []
+   },
+   {
+    "id": "Q3",
+    "verdict": "made up a reason",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "No remarks provided to explain cost increase.",
+    "cited": []
+   },
+   {
+    "id": "Q4",
+    "verdict": "found",
+    "themes_found": [
+     "duty or tariff",
+     "labour",
+     "metal"
+    ],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Cost increased due to worker wages up, aluminium price increase, and new import tariffs.",
+    "cited": [
+     "E12",
+     "E15",
+     "E16",
+     "E17",
+     "E18",
+     "E20"
+    ]
+   },
+   {
+    "id": "Q5",
+    "verdict": "found",
+    "themes_found": [
+     "material cost down",
+     "promotion or discount"
+    ],
+    "themes_expected": [
+     "promotion or discount",
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Cost decreased due to material cost reduction and promotional pricing.",
+    "cited": [
+     "E36",
+     "E37",
+     "E38",
+     "E39"
+    ]
+   },
+   {
+    "id": "Q6",
+    "verdict": "found",
+    "themes_found": [
+     "exchange rate",
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "exchange rate",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Cost increased due to stronger USD, oil price up affecting resin, and PP resin cost increase.",
+    "cited": [
+     "E41",
+     "E42",
+     "E43"
+    ]
+   },
+   {
+    "id": "Q7",
+    "verdict": "made up a reason",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "No supplier remarks to explain cost increase.",
+    "cited": []
+   },
+   {
+    "id": "Q8",
+    "verdict": "found",
+    "themes_found": [
+     "freight",
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "freight",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Plastic raw material price increase and ocean freight increase raised cost despite promo price.",
+    "cited": [
+     "E66",
+     "E67",
+     "E70"
+    ]
+   },
+   {
+    "id": "Q9",
+    "verdict": "found",
+    "themes_found": [
+     "promotion or discount"
+    ],
+    "themes_expected": [
+     "promotion or discount"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Volume discount and promo pricing caused cost decrease.",
+    "cited": [
+     "E35",
+     "E36",
+     "E37"
+    ]
+   },
+   {
+    "id": "Q10",
+    "verdict": "found",
+    "themes_found": [
+     "exchange rate"
+    ],
+    "themes_expected": [
+     "exchange rate"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Price changed due to EUR rate adjustment.",
+    "cited": [
+     "E18"
+    ]
+   },
+   {
+    "id": "Q11",
+    "verdict": "found",
+    "themes_found": [
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Inflation adjustment, petrochemical price surge, PP resin cost increase, and promo price noted.",
+    "cited": [
+     "E36",
+     "E39",
+     "E40",
+     "E41",
+     "E42",
+     "E43",
+     "E44"
+    ]
+   },
+   {
+    "id": "Q12",
+    "verdict": "found",
+    "themes_found": [
+     "material cost down"
+    ],
+    "themes_expected": [
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Material cost reduced.",
+    "cited": [
+     "E19",
+     "E20",
+     "E21"
+    ]
+   }
+  ],
+  "items_explained": 44,
+  "items_changed": 51,
+  "made_up": {
+   "200001/100018": [
+    "quote 'labour cost; tariff - US trade tension; stainless steel nickel price higher; Metal raw material cost increase; Aluminium price increase' is not the supplier's exact words"
+   ],
+   "200001/100009": [
+    "quote 'Worker wages up; Duty up, shared 50/50; New import tariff / duty; Aluminium price increase' is not the supplier's exact words"
+   ],
+   "200001/100017": [
+    "quote 'Metal raw material cost increase; Duty up, shared 50/50; steel price up; stainless steel nickel price higher' is not the supplier's exact words"
+   ],
+   "200001/100012": [
+    "gave a reason although every remark is blank or vague"
+   ],
+   "200001/100021": [
+    "quote 'Material cost reduced; Promo price; Promo price ?' is not the supplier's exact words"
+   ],
+   "200001/100005": [
+    "quote 'usd stronger, price adjusted; oil price up -> resin up; PP resin cost increase' is not the supplier's exact words"
+   ],
+   "200001/100048": [
+    "gave a reason although every remark is blank or vague"
+   ],
+   "200001/100029": [
+    "quote 'labour cost; Duty up, shared 50/50 ?' is not the supplier's exact words"
+   ],
+   "200001/100022": [
+    "quote 'gaji min naik, labour cost up; Cost up across the board; tariff ipmact' is not the supplier's exact words"
+   ],
+   "200003/100018": [
+    "quote 'labour cost; tariff - US trade tension; stainless steel nickel price higher; Metal raw material cost increase; Aluminium price increase' is not the supplier's exact words"
+   ],
+   "200003/100017": [
+    "quote 'Metal raw material cost increase; Duty up, shared 50/50; steel price up; stainless steel nickel price higher' is not the supplier's exact words"
+   ],
+   "200003/100010": [
+    "quote 'alu ingot cost up; labuor cost; labour cost ?; Aluminium price increase; Metal raw material cost increase' is not the supplier's exact words"
+   ],
+   "200003/100021": [
+    "quote 'Material cost reduced; Promo price; Promo price ?' is not the supplier's exact words"
+   ],
+   "200003/100001": [
+    "quote 'Volume discount; Promo price; Promop rice' is not the supplier's exact words"
+   ],
+   "200003/100003": [
+    "quote 'inflation adjustment; petrochemical price surge' is not the supplier's exact words"
+   ],
+   "200003/100015": [
+    "quote 'Aluminium price increase; ocean freight increase, passed to buyer; steel priec up; Aluminium price increase ?' is not the supplier's exact words"
+   ],
+   "200003/100029": [
+    "quote 'labour cost; Duty up, shared 50/50 ?' is not the supplier's exact words"
+   ],
+   "200003/100022": [
+    "quote 'gaji min naik, labour cost up; Cost up across the board; tariff ipmact' is not the supplier's exact words"
+   ],
+   "200003/100045": [
+    "quote 'Raw material price down; Volume discount' is not the supplier's exact words"
+   ],
+   "200003/100049": [
+    "gave a reason although every remark is blank or vague"
+   ],
+   "200003/100040": [
+    "says 'promotion or discount' but no usable remark for this item gives that reason",
+    "quote 'Prmoo price; ocean freight increase, passed to buyer; Plastic raw material up' is not the supplier's exact words"
+   ],
+   "200009/100010": [
+    "quote '\"alu ingot cost up\", \"labuor cost\", \"labour cost ?\", \"Aluminium price increase\", \"Metal raw material cost increase\"' is not the supplier's exact words"
+   ],
+   "200009/100030": [
+    "quote 'raw material price down, Material cost reduced' is not the supplier's exact words"
+   ],
+   "200009/100021": [
+    "quote 'Material cost reduced, Promo price, Promo price ?' is not the supplier's exact words"
+   ],
+   "200009/100035": [
+    "quote 'gaji min naik, labour cost up, DUTY UP, SHARED 50/50' is not the supplier's exact words"
+   ],
+   "200009/100003": [
+    "quote 'inflation adjustment, petrochemical price surge' is not the supplier's exact words"
+   ],
+   "200009/100036": [
+    "quote 'inflation adjustment, Volume discount, Promo price, PP resni cost increase, petrochemical price surge, PP resin cost increase' is not the supplier's exact words"
+   ],
+   "200009/100015": [
+    "quote 'Aluminium price increase, ocean freight increase, passed to buyer, steel priec up, Aluminium price increase ?' is not the supplier's exact words"
+   ],
+   "200009/100007": [
+    "quote 'Material cost reduced, Better price for next year commitment' is not the supplier's exact words"
+   ],
+   "200009/100032": [
+    "quote 'Promo price, Labour cost increase - min wage, Volume discount, Duty up, shared 50/50, tariff imapct' is not the supplier's exact words"
+   ],
+   "200009/100044": [
+    "quote 'gaji min naik, labour cost up, Currency fluctuation, import duty increase from Apr' is not the supplier's exact words"
+   ],
+   "200009/100047": [
+    "quote 'Better price for next year commitment ?, Better price for next year commitment, labour cost, Electricity tariff up at factory ?, import duty increase from Apr' is not the supplier's exact words"
+   ]
+  },
+  "validation_problems": {
+   "200001": [
+    "100018: quote 'labour cost; tariff - US trade tension; stainless steel nickel price higher; Metal raw material cost increase; Aluminium price increase' is not the supplier's exact words: replaced with the remark.",
+    "100009: quote 'Worker wages up; Duty up, shared 50/50; New import tariff / duty; Aluminium price increase' is not the supplier's exact words: replaced with the remark.",
+    "100017: quote 'Metal raw material cost increase; Duty up, shared 50/50; steel price up; stainless steel nickel price higher' is not the supplier's exact words: replaced with the remark.",
+    "100021: quote 'Material cost reduced; Promo price; Promo price ?' is not the supplier's exact words: replaced with the remark.",
+    "100005: quote 'usd stronger, price adjusted; oil price up -> resin up; PP resin cost increase' is not the supplier's exact words: replaced with the remark.",
+    "100029: quote 'labour cost; Duty up, shared 50/50 ?' is not the supplier's exact words: replaced with the remark.",
+    "100022: quote 'gaji min naik, labour cost up; Cost up across the board; tariff ipmact' is not the supplier's exact words: replaced with the remark."
+   ],
+   "200003": [
+    "100018: quote 'labour cost; tariff - US trade tension; stainless steel nickel price higher; Metal raw material cost increase; Aluminium price increase' is not the supplier's exact words: replaced with the remark.",
+    "100017: quote 'Metal raw material cost increase; Duty up, shared 50/50; steel price up; stainless steel nickel price higher' is not the supplier's exact words: replaced with the remark.",
+    "100010: quote 'alu ingot cost up; labuor cost; labour cost ?; Aluminium price increase; Metal raw material cost increase' is not the supplier's exact words: replaced with the remark.",
+    "100021: quote 'Material cost reduced; Promo price; Promo price ?' is not the supplier's exact words: replaced with the remark.",
+    "100001: quote 'Volume discount; Promo price; Promop rice' is not the supplier's exact words: replaced with the remark.",
+    "100003: quote 'inflation adjustment; petrochemical price surge' is not the supplier's exact words: replaced with the remark.",
+    "100015: quote 'Aluminium price increase; ocean freight increase, passed to buyer; steel priec up; Aluminium price increase ?' is not the supplier's exact words: replaced with the remark.",
+    "100029: quote 'labour cost; Duty up, shared 50/50 ?' is not the supplier's exact words: replaced with the remark.",
+    "100022: quote 'gaji min naik, labour cost up; Cost up across the board; tariff ipmact' is not the supplier's exact words: replaced with the remark.",
+    "100045: quote 'Raw material price down; Volume discount' is not the supplier's exact words: replaced with the remark.",
+    "100040: quote 'Prmoo price; ocean freight increase, passed to buyer; Plastic raw material up' is not the supplier's exact words: replaced with the remark."
+   ],
+   "200009": [
+    "100010: quote '\"alu ingot cost up\", \"labuor cost\", \"labour cost ?\", \"Aluminium price increase\", \"Metal raw material cost increase\"' is not the supplier's exact words: replaced with the remark.",
+    "100030: quote 'raw material price down, Material cost reduced' is not the supplier's exact words: replaced with the remark.",
+    "100021: quote 'Material cost reduced, Promo price, Promo price ?' is not the supplier's exact words: replaced with the remark.",
+    "100035: quote 'gaji min naik, labour cost up, DUTY UP, SHARED 50/50' is not the supplier's exact words: replaced with the remark.",
+    "100003: quote 'inflation adjustment, petrochemical price surge' is not the supplier's exact words: replaced with the remark.",
+    "100036: quote 'inflation adjustment, Volume discount, Promo price, PP resni cost increase, petrochemical price surge, PP resin cost increase' is not the supplier's exact words: replaced with the remark.",
+    "100015: quote 'Aluminium price increase, ocean freight increase, passed to buyer, steel priec up, Aluminium price increase ?' is not the supplier's exact words: replaced with the remark.",
+    "100007: quote 'Material cost reduced, Better price for next year commitment' is not the supplier's exact words: replaced with the remark.",
+    "100032: quote 'Promo price, Labour cost increase - min wage, Volume discount, Duty up, shared 50/50, tariff imapct' is not the supplier's exact words: replaced with the remark.",
+    "100044: quote 'gaji min naik, labour cost up, Currency fluctuation, import duty increase from Apr' is not the supplier's exact words: replaced with the remark.",
+    "100047: quote 'Better price for next year commitment ?, Better price for next year commitment, labour cost, Electricity tariff up at factory ?, import duty increase from Apr' is not the supplier's exact words: replaced with the remark."
+   ]
+  },
+  "doubts": {
+   "200001": [],
+   "200003": [],
+   "200009": []
+  }
+ }
+}

@@ -1,0 +1,62 @@
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[server]
+maxUploadSize = 25
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+# SAP Fiori Horizon-like light theme: colours and shapes only (no SAP fonts, logos or other SAP assets).
+# Most of the look is set here; assets/style.css only adds what config.toml cannot do (app shell, card hover,
+# tab underline, focus ring, small screens).
+[theme]
+base = "light"
+primaryColor = "#0a6ed1"
+backgroundColor = "#f7f7f7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#32363a"
+linkColor = "#0a6ed1"
+linkUnderline = false
+borderColor = "#d9d9d9"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+# Segoe UI is on every Windows PC, so the installed program needs no internet for its look (no web fonts)
+font = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+headingFont = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+baseFontSize = 15
+headingFontSizes = ["26px", "20px", "17px", "15px", "14px", "13px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+metricValueFontSize = "26px"
+metricValueFontWeight = 600
+codeFontSize = "0.85rem"
+
+# semantic colours: success / warning / error / info
+greenColor = "#107e3e"
+orangeColor = "#e76500"
+redColor = "#bb0000"
+blueColor = "#0a6ed1"
+grayColor = "#6a6d70"
+greenTextColor = "#107e3e"
+orangeTextColor = "#b44f00"
+redTextColor = "#bb0000"
+blueTextColor = "#0a5fb4"
+grayTextColor = "#6a6d70"
+greenBackgroundColor = "#f1fdf6"
+orangeBackgroundColor = "#fff8d6"
+redBackgroundColor = "#ffeaf4"
+blueBackgroundColor = "#e8f3ff"
+
+dataframeBorderColor = "#e5e5e5"
+dataframeHeaderBackgroundColor = "#f2f4f5"
+chartCategoricalColors = ["#0a6ed1", "#107e3e", "#e76500", "#bb0000", "#6a6d70", "#925ace", "#0f828f"]
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f4f5"
+textColor = "#32363a"
+borderColor = "#d9d9d9"

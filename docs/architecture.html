@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- Source of docs/architecture.png. Re-draw with: .venv\Scripts\python.exe scripts\render_diagram.py -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Architecture - Price Change Explainer</title>
+<style>
+  body { margin: 0; font: 13px/1.35 "Segoe UI", Arial, sans-serif; color: #1b1f24; background: #fff; }
+  .wrap { width: 1400px; padding: 18px 22px; box-sizing: border-box; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: #4a5360; margin: 0 0 14px; }
+  .grid { display: grid; grid-template-columns: 250px 1fr 270px; gap: 16px; }
+  .zone { border: 2px dashed #8a94a3; border-radius: 10px; padding: 10px; }
+  .zone > h2 { font-size: 14px; margin: 0 0 8px; }
+  .legacy { background: #f3f4f6; }
+  .app { background: #eef5fc; border-color: #0b5cad; border-style: solid; }
+  .ext { background: #fff7e6; border-color: #b7791f; }
+  .box { background: #fff; border: 1.5px solid #6b7785; border-radius: 8px; padding: 7px 9px; margin: 0 0 8px; }
+  .box b { display: block; }
+  .box small { color: #4a5360; display: block; }
+  .ro { border-style: dashed; }
+  .ai { border-color: #b7791f; }
+  .guard { border-color: #a3160d; background: #fff1f0; }
+  .flow { background: #fff; border: 1.5px solid #0b5cad; border-radius: 8px; padding: 10px 12px; }
+  .flow h3 { margin: 0 0 8px; font-size: 14px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .step { display: grid; grid-template-columns: 24px 1fr; gap: 6px; align-items: start; margin: 0 0 6px; }
+  .n { background: #0b5cad; color: #fff; border-radius: 50%; width: 22px; height: 22px; text-align: center; line-height: 22px; font-weight: 700; font-size: 12px; }
+  .layouts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .layout { border: 2px solid #4a5360; border-radius: 10px; padding: 10px 12px; }
+  .layout h3 { margin: 0 0 6px; font-size: 14px; }
+  code { font: 12px Consolas, monospace; background: #f3f4f6; padding: 0 3px; border-radius: 3px; }
+  .arrow { color: #0b5cad; font-weight: 700; }
+  .key { color: #a3160d; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Price Change Explainer (Scenario 1): architecture and data flow</h1>
+  <p class="sub">Read only from the legacy files <span class="arrow">→</span> one Python program (Streamlit page, no database) <span class="arrow">→</span> an answer on screen. Calculations in code; the AI only groups the supplier remarks.</p>
+
+  <div class="grid">
+    <div class="zone legacy">
+      <h2>Legacy files (read only, never the database)</h2>
+      <div class="box ro"><b>SAP export files (folder 1)</b><small>SAP_EXPORT_BOM.csv, SAP_EXPORT_COSTED_BOM.csv (CS03), SAP_EXPORT_PRICE_CONDITIONS.csv (ME13), SE16_MARA / LFA1 / TCURR.txt</small></div>
+      <div class="box ro"><b>Company Excel files (folder 2)</b><small>price_lists/PriceList_*.xlsx (2026 remarks, 2027 quotes; 4 layouts)<br>Old Product Bom/OldBOM_FY2025_*.xlsx</small></div>
+      <div class="box ro"><b>sample_data/</b><small>3 products, cut by sample_data/make_sample.py</small></div>
+    </div>
+
+    <div class="zone app">
+      <h2>The program: Python, Streamlit page on 127.0.0.1 (no database)</h2>
+      <div class="flow">
+        <h3>From the files to one answer</h3>
+        <div class="cols">
+          <div>
+            <div class="step"><span class="n">1</span><span><code>safe_files.py</code>: open read only, type and size limits, formulas never run, each row keeps file › sheet › row</span></div>
+            <div class="step"><span class="n">2</span><span><code>importer.py</code> + <code>money.py</code>: SAP report lists and Excel layouts → clean records, exact decimals; unreadable cells flagged</span></div>
+            <div class="step"><span class="n">3</span><span><code>costing.py</code>: average of valid prices × latest rate, SAP rounding → must equal CS03 (check shown on the page)</span></div>
+            <div class="step"><span class="n">4</span><span><code>compare.py</code>: line now − line last year = signed contribution; they add up exactly to the change</span></div>
+          </div>
+          <div>
+            <div class="step"><span class="n">5</span><span><code>reasons.py</code>: suppliers then and now, own price vs exchange rate, 2026 remarks (reasons), 2027 quotes (outlook only), flags</span></div>
+            <div class="step"><span class="n">6</span><span><code>pipeline.py</code>: reads both folders once (cached); <code>app.py</code> shows the product in 33–48 ms</span></div>
+            <div class="step"><span class="n">7</span><span><code>explain.py</code>: <b>Explain with AI</b> → remark quality in code → minimal evidence → AI → checks → answer, or the answer without AI</span></div>
+            <div class="step"><span class="n">8</span><span>Every AI call logged (tokens, time, no key) in <code>logs/runs.jsonl</code></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="cols" style="margin-top:10px">
+        <div class="box"><b>Settings (settings.py)</b><small>environment / .env first, then %APPDATA%\PriceChangeExplainer\settings.json · <span class="key">AI key: program only, shown masked</span></small></div>
+        <div class="box"><b>First-run window (launcher.py)</b><small>a desktop window, not a web page: key + Test key, two folders or sample data. No setup endpoint exists.</small></div>
+      </div>
+    </div>
+
+    <div class="zone ext">
+      <h2>Outside services</h2>
+      <div class="box ai"><b>AI service (OpenAI-compatible)</b><small>Model gpt-6-luna, prompt prompts/explain_v3.md. Receives only: changed items (code, name, up/down), supplier company names and their usable 2026 remarks, marked as untrusted data. Never file paths, people, or the key in the text.</small></div>
+      <div class="box guard"><b>Answer checks (in code)</b><small>Every cited remark must belong to that item; every quote must be the supplier's exact words; every number must be in the data; else the answer without AI.</small></div>
+      <div class="box"><b>Browser</b><small>Shows the page from 127.0.0.1 only. Never receives the key or the settings file. Supplier text is escaped.</small></div>
+    </div>
+  </div>
+
+  <div class="layouts">
+    <div class="layout">
+      <h3>Layout A: from source (developers)</h3>
+      <div>git clone → <code>.env</code> (from <code>.env.example</code>) → <code>python -m venv .venv</code>, <code>pip install -r requirements-dev.txt</code> → <code>streamlit run src\app.py</code> (http://localhost:8501), or <code>python src\launcher.py</code> for the user flow. Tests: <code>pytest</code> with a stand-in AI. Log: <code>logs\runs.jsonl</code> in the repo folder.</div>
+    </div>
+    <div class="layout">
+      <h3>Layout B: installed on one Windows PC (no Python needed)</h3>
+      <div>Setup .exe (Inno Setup, <code>installer/pcx.iss</code>, built by <code>installer/build.py</code> + <code>release.yml</code>) puts Python, the libraries, the code, prompts and sample in <code>%LOCALAPPDATA%\Programs\PriceChangeExplainer</code>. The shortcut runs <code>PriceChangeExplainer.exe</code> (launcher): first-run window if no settings, then the page on 127.0.0.1 (8501 or a free port) and the browser. Settings and log: <code>%APPDATA%\PriceChangeExplainer</code>.</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,259 @@
+/* SAP Fiori Horizon-like look for the Price change explainer (colours and shapes only, no SAP assets).
+ *
+ * Colours, fonts, radii and semantic colours are set in .streamlit/config.toml; this file adds what Streamlit's
+ * theme options cannot do. Loaded by src/ui/sap_theme.py.
+ *
+ * Never write a less-than sign anywhere in this file, comments included: Streamlit's HTML cleaner then drops the
+ * whole stylesheet without an error (the child combinator, a greater-than sign, is fine).
+ *
+ * Selectors:
+ *  - .st-key-NAME classes come from key="NAME" on a Streamlit element. They are part of Streamlit's public API.
+ *  - [data-testid=...] and [data-baseweb=...] are Streamlit internals. Each one is marked "VERSION-SENSITIVE
+ *    (Streamlit 1.58)". If a Streamlit update changes them, that rule silently stops applying; the page still works.
+ */
+
+:root {
+  /* colours */
+  --sap-primary: #0a6ed1;
+  --sap-primary-hover: #085caf;
+  --sap-primary-pressed: #0854a0;
+  --sap-bg: #f7f7f7;
+  --sap-surface: #ffffff;
+  --sap-surface-alt: #f2f4f5;
+  --sap-border: #d9d9d9;
+  --sap-border-strong: #bcc3ca;
+  --sap-text: #32363a;
+  --sap-text-muted: #6a6d70;
+  --sap-success: #107e3e;
+  --sap-warning: #e76500;
+  --sap-error: #bb0000;
+  --sap-info: #0a6ed1;
+  --sap-focus: #0a6ed1;
+
+  /* shape */
+  --sap-radius-sm: 8px;
+  --sap-radius-md: 10px;
+  --sap-radius-lg: 12px;
+  --sap-shadow-sm: 0 0 2px rgba(34, 53, 72, 0.1), 0 2px 4px rgba(34, 53, 72, 0.08);
+
+  /* spacing scale */
+  --sap-space-1: 4px;
+  --sap-space-2: 8px;
+  --sap-space-3: 12px;
+  --sap-space-4: 16px;
+  --sap-space-5: 24px;
+}
+
+/* ---------- page frame ---------- */
+
+/* VERSION-SENSITIVE (Streamlit 1.58): the main content column. Less empty space above the header bar,
+   and lines no wider than a large monitor's comfortable reading width. */
+[data-testid="stMainBlockContainer"] {
+  padding-top: 3.5rem;
+  padding-bottom: var(--sap-space-5);
+  max-width: 1440px;
+}
+
+/* ---------- app shell: header bar and status bar (stable .st-key- classes) ---------- */
+
+.st-key-sap_header {
+  background: var(--sap-surface);
+  border: 1px solid var(--sap-border);
+  border-radius: var(--sap-radius-lg);
+  box-shadow: var(--sap-shadow-sm);
+  padding: var(--sap-space-2) var(--sap-space-4);
+}
+
+.st-key-sap_status {
+  background: var(--sap-surface);
+  border: 1px solid var(--sap-border);
+  border-radius: var(--sap-radius-sm);
+  padding: var(--sap-space-2) var(--sap-space-4);
+  margin-top: var(--sap-space-4);
+  row-gap: var(--sap-space-1);
+}
+
+/* ---------- sidebar ---------- */
+
+/* VERSION-SENSITIVE (Streamlit 1.58): sidebar content area. Less empty space above the first heading. */
+[data-testid="stSidebarUserContent"] {
+  padding-top: var(--sap-space-2);
+}
+
+/* key="side-data" and key="side-ai": the grouped sections under the product list.
+   Light grey panels on the white sidebar, slightly smaller text, values may break inside long folder names. */
+[class*="st-key-side-"] {
+  background: var(--sap-surface-alt);
+  border-color: transparent;
+  border-radius: var(--sap-radius-md);
+  padding: var(--sap-space-3);
+  gap: var(--sap-space-2);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+[class*="st-key-side-"] p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* ---------- cards: KPI tiles and per-item cards ---------- */
+
+/* key="kpis" holds the three metrics: tiles of equal height in one row (st.container has no "stretch" alignment).
+   "div." makes this rule a little more specific than Streamlit's own align-items rule, without !important. */
+div.st-key-kpis {
+  align-items: stretch;
+}
+
+/* VERSION-SENSITIVE (Streamlit 1.58): the element wrapper sets height 100%, which stops the stretch above */
+div.st-key-kpis > [data-testid="stElementContainer"] {
+  height: auto;
+}
+
+/* VERSION-SENSITIVE (Streamlit 1.58): stMetric test id */
+.st-key-kpis [data-testid="stMetric"] {
+  background: var(--sap-surface);
+  box-shadow: var(--sap-shadow-sm);
+  border-radius: var(--sap-radius-lg);
+}
+
+/* VERSION-SENSITIVE (Streamlit 1.58): metric label in the muted text colour, like a Fiori tile header */
+.st-key-kpis [data-testid="stMetricLabel"] {
+  color: var(--sap-text-muted);
+}
+
+/* key="card-ITEM" on every bordered item container in the Answer tab */
+[class*="st-key-card-"] {
+  background: var(--sap-surface);
+  border-radius: var(--sap-radius-lg);
+  box-shadow: var(--sap-shadow-sm);
+}
+
+/* ---------- buttons ---------- */
+
+/* VERSION-SENSITIVE (Streamlit 1.58): button test ids. Fiori: emphasized (primary) and default buttons. */
+[data-testid="stBaseButton-primary"]:hover {
+  background-color: var(--sap-primary-hover);
+  border-color: var(--sap-primary-hover);
+}
+
+[data-testid="stBaseButton-primary"]:active {
+  background-color: var(--sap-primary-pressed);
+  border-color: var(--sap-primary-pressed);
+}
+
+[data-testid="stBaseButton-secondary"] {
+  background-color: var(--sap-surface);
+  border-color: var(--sap-border-strong);
+  color: var(--sap-primary);
+}
+
+[data-testid="stBaseButton-secondary"]:hover {
+  background-color: #eaf3fc;
+  border-color: var(--sap-primary);
+  color: var(--sap-primary-hover);
+}
+
+[data-testid="stBaseButton-secondary"]:active {
+  background-color: #d8e9f8;
+  color: var(--sap-primary-pressed);
+}
+
+/* ---------- tabs ---------- */
+
+/* VERSION-SENSITIVE (Streamlit 1.58): tabs are BaseWeb components. Bold selected tab, white tab strip. */
+[data-baseweb="tab-list"] {
+  background: var(--sap-surface);
+  border: 1px solid var(--sap-border);
+  border-radius: var(--sap-radius-lg) var(--sap-radius-lg) 0 0;
+  padding: 0 var(--sap-space-4);
+}
+
+[data-baseweb="tab"][aria-selected="true"] {
+  font-weight: 600;
+}
+
+/* The open tab's content: one white section under the tab strip, like a section of a Fiori object page. */
+[data-baseweb="tab-panel"] {
+  background: var(--sap-surface);
+  border: 1px solid var(--sap-border);
+  border-top: none;
+  border-radius: 0 0 var(--sap-radius-lg) var(--sap-radius-lg);
+  padding: var(--sap-space-4) var(--sap-space-5) var(--sap-space-5);
+}
+
+/* ---------- expanders ---------- */
+
+/* VERSION-SENSITIVE (Streamlit 1.58): expander test id. White panel on the grey page. */
+[data-testid="stExpander"] details {
+  background: var(--sap-surface);
+}
+
+[data-testid="stExpander"] summary:hover {
+  color: var(--sap-primary);
+}
+
+/* ---------- alerts (message strips) ---------- */
+
+/* VERSION-SENSITIVE (Streamlit 1.58): alert test id. Thin border in the text colour of each alert type. */
+[data-testid="stAlertContainer"] {
+  border: 1px solid currentColor;
+  border-radius: var(--sap-radius-sm);
+}
+
+/* ---------- accessibility ---------- */
+
+/* A clear focus ring for keyboard users on everything that can take focus (mouse clicks are not affected). */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+[role="tab"]:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--sap-focus);
+  outline-offset: 2px;
+}
+
+/* Respect "reduce motion" in Windows settings. !important is the one exception in this file: Streamlit sets its
+   animations with more specific, generated class names, and this rule must win over all of them. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- responsive ---------- */
+
+/* 1024 px and narrower: tighter page margins. VERSION-SENSITIVE (Streamlit 1.58): stMainBlockContainer. */
+@media (max-width: 1100px) {
+  [data-testid="stMainBlockContainer"] {
+    padding-left: var(--sap-space-5);
+    padding-right: var(--sap-space-5);
+  }
+}
+
+/* Phones: header and status bar stack, smaller page title. */
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] {
+    padding-left: var(--sap-space-3);
+    padding-right: var(--sap-space-3);
+  }
+
+  .st-key-sap_header {
+    padding: var(--sap-space-2) var(--sap-space-3);
+  }
+
+  [data-baseweb="tab-panel"] {
+    padding: var(--sap-space-3);
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}

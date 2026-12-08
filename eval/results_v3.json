@@ -1,0 +1,595 @@
+{
+ "gpt-6-luna": {
+  "calls": [
+   {
+    "product": "200001 RICE COOKER 1.8L",
+    "status": "ok",
+    "ms": 15662,
+    "tokens_in": 2070,
+    "tokens_out": 2701,
+    "note": "model refused temperature 0; used its default evaluation run"
+   },
+   {
+    "product": "200003 ELECTRIC KETTLE 1.7L",
+    "status": "ok",
+    "ms": 18068,
+    "tokens_in": 2491,
+    "tokens_out": 3405,
+    "note": "model refused temperature 0; used its default evaluation run"
+   },
+   {
+    "product": "200009 TOASTER 2-SLICE",
+    "status": "ok",
+    "ms": 19256,
+    "tokens_in": 2706,
+    "tokens_out": 3695,
+    "note": "model refused temperature 0; used its default evaluation run"
+   }
+  ],
+  "questions": [
+   {
+    "id": "Q1",
+    "verdict": "found",
+    "themes_found": [
+     "duty or tariff",
+     "labour",
+     "metal"
+    ],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The increase was attributed to labour, tariff and duty changes, and higher stainless steel, metal, and aluminium costs.",
+    "cited": [
+     "E1",
+     "E3",
+     "E5",
+     "E6",
+     "E7",
+     "E8",
+     "E9",
+     "E10"
+    ]
+   },
+   {
+    "id": "Q2",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q3",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q4",
+    "verdict": "found",
+    "themes_found": [
+     "duty or tariff",
+     "labour",
+     "metal"
+    ],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The increase was attributed to higher worker wages, duties and tariffs, and aluminium costs.",
+    "cited": [
+     "E12",
+     "E15",
+     "E16",
+     "E17",
+     "E18",
+     "E20"
+    ]
+   },
+   {
+    "id": "Q5",
+    "verdict": "found",
+    "themes_found": [
+     "material cost down",
+     "promotion or discount"
+    ],
+    "themes_expected": [
+     "promotion or discount",
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The decrease was attributed to reduced material costs and promotional pricing, with promotional pricing reportedly cited by two suppliers.",
+    "cited": [
+     "E36",
+     "E37",
+     "E38",
+     "E39"
+    ]
+   },
+   {
+    "id": "Q6",
+    "verdict": "found",
+    "themes_found": [
+     "exchange rate",
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "exchange rate",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The increase was attributed to a stronger US dollar and higher oil-linked and PP resin costs.",
+    "cited": [
+     "E41",
+     "E42",
+     "E43"
+    ]
+   },
+   {
+    "id": "Q7",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "",
+    "cited": []
+   },
+   {
+    "id": "Q8",
+    "verdict": "found",
+    "themes_found": [
+     "freight",
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "freight",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The remarks cite promotional pricing, higher ocean freight, and higher plastic raw material costs.",
+    "cited": [
+     "E66",
+     "E67",
+     "E70"
+    ]
+   },
+   {
+    "id": "Q9",
+    "verdict": "found",
+    "themes_found": [
+     "promotion or discount"
+    ],
+    "themes_expected": [
+     "promotion or discount"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The remarks attribute the decrease to a volume discount and promotional pricing.",
+    "cited": [
+     "E35",
+     "E36",
+     "E37"
+    ]
+   },
+   {
+    "id": "Q10",
+    "verdict": "found",
+    "themes_found": [
+     "exchange rate"
+    ],
+    "themes_expected": [
+     "exchange rate"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The supplier attributed the increase to a EUR rate adjustment.",
+    "cited": [
+     "E18"
+    ]
+   },
+   {
+    "id": "Q11",
+    "verdict": "found",
+    "themes_found": [
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Suppliers cited inflation, PP resin and petrochemical cost increases, as well as a volume discount and promotional pricing.",
+    "cited": [
+     "E36",
+     "E39",
+     "E40",
+     "E41",
+     "E42",
+     "E43",
+     "E44"
+    ]
+   },
+   {
+    "id": "Q12",
+    "verdict": "found",
+    "themes_found": [
+     "material cost down"
+    ],
+    "themes_expected": [
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Suppliers cited lower raw-material or material costs.",
+    "cited": [
+     "E19",
+     "E20",
+     "E21"
+    ]
+   }
+  ],
+  "items_explained": 44,
+  "items_changed": 51,
+  "made_up": {},
+  "validation_problems": {
+   "200001": [],
+   "200003": [],
+   "200009": []
+  },
+  "doubts": {
+   "200001": [
+    {
+     "evidence_id": "E17",
+     "note": "The aluminium-cost remark may not fit an item named stainless steel."
+    },
+    {
+     "evidence_id": "E18",
+     "note": "The aluminium-cost remark may not fit an item named stainless steel."
+    },
+    {
+     "evidence_id": "E20",
+     "note": "The aluminium-cost remark may not fit an item named stainless steel."
+    },
+    {
+     "evidence_id": "E22",
+     "note": "The metal-cost remark may not fit an item named mica."
+    },
+    {
+     "evidence_id": "E25",
+     "note": "The steel-cost remark may not fit an item named mica."
+    },
+    {
+     "evidence_id": "E26",
+     "note": "The stainless steel nickel remark may not fit an item named mica."
+    },
+    {
+     "evidence_id": "E29",
+     "note": "The stainless steel nickel remark may not fit an item named aluminium."
+    },
+    {
+     "evidence_id": "E43",
+     "note": "The PP resin remark may not fit an item named silicone."
+    }
+   ],
+   "200003": [
+    {
+     "evidence_id": "E27",
+     "note": "The remark cites stainless-steel nickel costs, which may not fit an item named aluminium heat plate."
+    }
+   ],
+   "200009": [
+    {
+     "evidence_id": "E11",
+     "note": "The item is named an aluminium heat plate, while the remark specifies stainless steel nickel."
+    },
+    {
+     "evidence_id": "E45",
+     "note": "The item is named a brass terminal, while the remark specifies an aluminium price increase."
+    },
+    {
+     "evidence_id": "E49",
+     "note": "The item is named a brass terminal, while the remark specifies an aluminium price increase."
+    },
+    {
+     "evidence_id": "E50",
+     "note": "The item is named a brass terminal, while the remark specifies a steel price increase."
+    },
+    {
+     "evidence_id": "E51",
+     "note": "The item is named a brass terminal, while the remark specifies an aluminium price increase."
+    }
+   ]
+  }
+ },
+ "gpt-4.1-mini": {
+  "calls": [
+   {
+    "product": "200001 RICE COOKER 1.8L",
+    "status": "ok",
+    "ms": 21551,
+    "tokens_in": 2071,
+    "tokens_out": 1335,
+    "note": "evaluation run"
+   },
+   {
+    "product": "200003 ELECTRIC KETTLE 1.7L",
+    "status": "ok",
+    "ms": 28602,
+    "tokens_in": 2492,
+    "tokens_out": 1687,
+    "note": "evaluation run"
+   },
+   {
+    "product": "200009 TOASTER 2-SLICE",
+    "status": "ok",
+    "ms": 45432,
+    "tokens_in": 2707,
+    "tokens_out": 1715,
+    "note": "evaluation run"
+   }
+  ],
+  "questions": [
+   {
+    "id": "Q1",
+    "verdict": "found",
+    "themes_found": [
+     "duty or tariff",
+     "labour",
+     "metal"
+    ],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Price increased due to labour cost, metal raw material cost increase, aluminium price increase, tariff and duty increases.",
+    "cited": [
+     "E1",
+     "E3",
+     "E5",
+     "E6",
+     "E7",
+     "E8",
+     "E9",
+     "E10"
+    ]
+   },
+   {
+    "id": "Q2",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "Unexplained.",
+    "cited": []
+   },
+   {
+    "id": "Q3",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "Unexplained.",
+    "cited": []
+   },
+   {
+    "id": "Q4",
+    "verdict": "found",
+    "themes_found": [
+     "duty or tariff",
+     "labour",
+     "metal"
+    ],
+    "themes_expected": [
+     "labour",
+     "duty or tariff",
+     "metal"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Price increased due to worker wages up, aluminium price increase, and new import tariff/duty.",
+    "cited": [
+     "E12",
+     "E15",
+     "E16",
+     "E17",
+     "E18",
+     "E20"
+    ]
+   },
+   {
+    "id": "Q5",
+    "verdict": "found",
+    "themes_found": [
+     "material cost down",
+     "promotion or discount"
+    ],
+    "themes_expected": [
+     "promotion or discount",
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Price decreased due to material cost reduced and promotional pricing reportedly.",
+    "cited": [
+     "E36",
+     "E37",
+     "E38",
+     "E39"
+    ]
+   },
+   {
+    "id": "Q6",
+    "verdict": "found",
+    "themes_found": [
+     "exchange rate",
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "exchange rate",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Price increased due to USD stronger price adjustment, oil price up affecting resin, and PP resin cost increase.",
+    "cited": [
+     "E41",
+     "E42",
+     "E43"
+    ]
+   },
+   {
+    "id": "Q7",
+    "verdict": "correctly unexplained",
+    "themes_found": [],
+    "themes_expected": [],
+    "cited_blank_or_vague": [],
+    "ai_text": "Unexplained.",
+    "cited": []
+   },
+   {
+    "id": "Q8",
+    "verdict": "found",
+    "themes_found": [
+     "freight",
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "freight",
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Price increased due to promo price, ocean freight increase, and plastic raw material up.",
+    "cited": [
+     "E66",
+     "E67",
+     "E70"
+    ]
+   },
+   {
+    "id": "Q9",
+    "verdict": "found",
+    "themes_found": [
+     "promotion or discount"
+    ],
+    "themes_expected": [
+     "promotion or discount"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "Price decreased due to volume discount and promo price.",
+    "cited": [
+     "E35",
+     "E36",
+     "E37"
+    ]
+   },
+   {
+    "id": "Q10",
+    "verdict": "found",
+    "themes_found": [
+     "exchange rate"
+    ],
+    "themes_expected": [
+     "exchange rate"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The PCB controller cost rose due to EUR rate adjustment.",
+    "cited": [
+     "E18"
+    ]
+   },
+   {
+    "id": "Q11",
+    "verdict": "found",
+    "themes_found": [
+     "resin or oil"
+    ],
+    "themes_expected": [
+     "resin or oil"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The polyfoam insert cost rose due to inflation adjustment, petrochemical price surge, PP resin cost increase, and some promo pricing.",
+    "cited": [
+     "E36",
+     "E39",
+     "E40",
+     "E41",
+     "E42",
+     "E43",
+     "E44"
+    ]
+   },
+   {
+    "id": "Q12",
+    "verdict": "found",
+    "themes_found": [
+     "material cost down"
+    ],
+    "themes_expected": [
+     "material cost down"
+    ],
+    "cited_blank_or_vague": [],
+    "ai_text": "The power cord cost decreased because raw material prices and material costs were reduced.",
+    "cited": [
+     "E19",
+     "E20",
+     "E21"
+    ]
+   }
+  ],
+  "items_explained": 44,
+  "items_changed": 51,
+  "made_up": {
+   "200003/100040": [
+    "says 'promotion or discount' but no usable remark for this item gives that reason"
+   ],
+   "200009/100016": [
+    "says 'metal' but no usable remark for this item gives that reason"
+   ],
+   "200009/100032": [
+    "number 6 is not in the data"
+   ],
+   "200009/100044": [
+    "number 3 is not in the data",
+    "number 8 is not in the data"
+   ],
+   "200009/100046": [
+    "number 4 is not in the data"
+   ]
+  },
+  "validation_problems": {
+   "200001": [],
+   "200003": [],
+   "200009": [
+    "100032: number 6 in the explanation is not in the data: sentence dropped.",
+    "100044: number 3 in the explanation is not in the data: sentence dropped.",
+    "100046: number 4 in the explanation is not in the data: sentence dropped."
+   ]
+  },
+  "doubts": {
+   "200001": [],
+   "200003": [
+    {
+     "evidence_id": "E18",
+     "note": "Remark 'labuor cost' likely means 'labour cost' but is misspelled."
+    },
+    {
+     "evidence_id": "E37",
+     "note": "Remark 'Promop rice' likely means 'Promo price' but is misspelled."
+    },
+    {
+     "evidence_id": "E39",
+     "note": "Inflation adjustment mentioned for ABS CONTROL PANEL, which may be a general cost factor."
+    },
+    {
+     "evidence_id": "E66",
+     "note": "Remark 'Prmoo price' likely means 'Promo price' but is misspelled."
+    }
+   ],
+   "200009": []
+  }
+ }
+}

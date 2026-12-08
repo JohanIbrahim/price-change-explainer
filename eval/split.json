@@ -1,0 +1,23 @@
+{
+  "chosen_on": "2026-12-08",
+  "method": "random.Random(20261208).sample over the 12 product numbers in the Old Product Bom file names, chosen before any file was opened",
+  "holdout_unseen": [
+    "200001",
+    "200003",
+    "200009"
+  ],
+  "sample_data": [
+    "200005",
+    "200008",
+    "200012"
+  ],
+  "development": [
+    "200002",
+    "200004",
+    "200006",
+    "200007",
+    "200010",
+    "200011"
+  ],
+  "rule": "holdout products are not opened, printed or used while building; only scripts/evaluate.py reads them, after the code is frozen"
+}
